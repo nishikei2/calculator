@@ -1,3 +1,10 @@
+<!--
+	README.md
+	- Describes the minimal calculator demo and how to run it.
+	- Files: index.html, styles.css, app.js
+	- Docker: a Dockerfile is provided to serve the app via nginx.
+-->
+
 # Minimal Calculator (Muji-style)
 
 A small, minimalist calculator web app with a neutral aesthetic.
@@ -11,6 +18,7 @@ Files
 - [Calculator/index.html](Calculator/index.html)
 - [Calculator/styles.css](Calculator/styles.css)
 - [Calculator/app.js](Calculator/app.js)
+- [Calculator/Dockerfile](Calculator/Dockerfile)
 
 Notes
 

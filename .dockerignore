@@ -1,3 +1,6 @@
+.dockerignore
+# Files to ignore when building Docker context
+# macOS metadata, node modules and logs
 .DS_Store
 node_modules/
 *.log

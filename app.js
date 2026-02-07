@@ -1,17 +1,31 @@
+/*
+  app.js
+  - Manages calculator state and UI interactions.
+  - Blocks:
+    * DOM bindings and state
+    * Display updater
+    * Input sanitization
+    * Safe evaluation
+    * Click handler for keys
+    * Keyboard support
+*/
 (function(){
+  // DOM bindings and state
   const display = document.getElementById('display');
   let expr = '';
 
+  // Display updater: writes the current expression or result into the display area
   function updateDisplay(v){
     display.textContent = v || '0';
   }
 
+  // Input sanitization: allow digits, operators, parentheses, decimal point and spaces
   function sanitize(input){
-    // allow digits, operators, parentheses, decimal point and spaces
     if(/^[0-9+\-*/().\s]+$/.test(input)) return input;
     throw new Error('Invalid expression');
   }
 
+  // Evaluation: normalize unicode operators, sanitize, then evaluate safely
   function safeEval(input){
     const s = sanitize(input);
     // replace unicode minus and division/multiply with JS operators

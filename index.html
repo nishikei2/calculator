@@ -7,10 +7,20 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!--
+    index.html
+    - Defines the app structure: brand header, numeric display, and key grid.
+    - Top row: entry controls (Clear Entry `C`, All Clear `AC`, Backspace, Divide).
+    - Following rows: numeric keys, operators, decimal and equals button.
+    - Buttons use data-* attributes (`data-value`, `data-action`) consumed by `app.js`.
+  -->
   <main class="calculator" role="application" aria-label="Minimal calculator">
     <header class="brand">Calculator</header>
     <div class="display" id="display" aria-live="polite">0</div>
-    <div class="keys" role="group" aria-label="Calculator keys">
+        <!-- Keys grid: each <button> is one key. Use `data-value` for input keys
+          and `data-action` for control keys (clear, back, equals). -->
+        <div class="keys" role="group" aria-label="Calculator keys">
+      <!-- Top control row: C (clear entry), AC (all clear), backspace, divide -->
       <button class="key function" data-action="clear-entry">C</button>
       <button class="key function" data-action="clear">AC</button>
       <button class="key function" data-action="back">⌫</button>
@@ -31,6 +41,7 @@
       <button class="key" data-value="3">3</button>
       <button class="key operator" data-value="+">+</button>
 
+      <!-- Bottom row: 0, decimal (moved to column 3), equals -->
       <button class="key" data-value="0">0</button>
       <button class="key" data-value="." style="grid-column:3;">.</button>
       <button class="key equals" data-action="equals">=</button>

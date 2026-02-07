@@ -5,6 +5,12 @@
   --accent:#222222;
   --key:#f0f0ee;
 }
+/*
+  styles.css
+  - Defines visual tokens and layout for the calculator.
+  - Sections below: variables, global layout, calculator panel, display, keys grid,
+    and individual key styles (operators, equals, functions).
+*/
 *{box-sizing:border-box}
 html,body{height:100%}
 body{
@@ -24,6 +30,7 @@ body{
   box-shadow:0 6px 20px rgba(30,30,30,0.08);
   padding:18px;
 }
+.comments {}
 .brand{
   font-weight:600;
   font-size:14px;
@@ -42,12 +49,14 @@ body{
   color:var(--accent);
   word-break:break-all;
 }
+/* display: right-aligned readout area showing current expression/result */
 .keys{
   display:grid;
   grid-template-columns:repeat(4,1fr);
   gap:10px;
   margin-top:14px;
 }
+/* keys: grid layout for all buttons */
 .key{
   background:var(--key);
   border:1px solid #e6e6e4;
